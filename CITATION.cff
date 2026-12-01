@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Wind Turbine Blade Defect Segmentation Using U-Net"
+type: software
+authors:
+  - family-names: "Santana"
+    given-names: "Eduardo"
+version: 1.0.0
+date-released: 2026-12-01
+repository-code: "https://github.com/USERNAME/REPOSITORY"
+keywords:
+  - U-Net
+  - ResNet18
+  - Semantic Segmentation
+  - Wind Turbine
+  - Defect Detection
+  - Deep Learning
+  - PyTorch
