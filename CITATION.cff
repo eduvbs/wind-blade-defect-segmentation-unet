@@ -7,7 +7,7 @@ authors:
     given-names: "Eduardo"
 version: 1.0.0
 date-released: 2026-12-01
-repository-code: "https://github.com/USERNAME/REPOSITORY"
+repository-code: "https://github.com/eduvbs/wind-blade-defect-segmentation-unet/"
 keywords:
   - U-Net
   - ResNet18
